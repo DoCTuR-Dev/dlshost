@@ -1,1 +1,87 @@
-1.0
+{
+  "version": "1.1",
+  "update": {
+    "enabled": true,
+    "required": false,
+    "skip_enabled": true,
+    "title": {
+      "en": "Update available",
+      "fa": "به‌روزرسانی آماده است",
+      "ru": "Доступно обновление",
+      "ar": "يتوفر تحديث",
+      "hi": "अपडेट उपलब्ध है",
+      "ur": "اپ ڈیٹ دستیاب ہے"
+    },
+    "message": {
+      "en": "A new version of DLS Host is ready. Choose a download source.",
+      "fa": "نسخه جدید DLS Host آماده است. منبع دریافت را انتخاب کنید.",
+      "ru": "Доступна новая версия DLS Host. Выберите источник загрузки.",
+      "ar": "الإصدار الجديد من DLS Host جاهز. اختر مصدر التنزيل.",
+      "hi": "DLS Host का नया संस्करण उपलब्ध है। डाउनलोड स्रोत चुनें।",
+      "ur": "DLS Host کا نیا ورژن دستیاب ہے۔ ڈاؤن لوڈ کا ذریعہ منتخب کریں۔"
+    },
+    "version_label": {
+      "en": "Available version",
+      "fa": "نسخه موجود",
+      "ru": "Доступная версия",
+      "ar": "الإصدار المتاح",
+      "hi": "उपलब्ध संस्करण",
+      "ur": "دستیاب ورژن"
+    },
+    "skip_text": {
+      "en": "Later",
+      "fa": "بعداً",
+      "ru": "Позже",
+      "ar": "لاحقاً",
+      "hi": "बाद में",
+      "ur": "بعد میں"
+    },
+    "download_started": {
+      "en": "Download started",
+      "fa": "دانلود شروع شد",
+      "ru": "Загрузка началась",
+      "ar": "بدأ التنزيل",
+      "hi": "डाउनलोड शुरू हुआ",
+      "ur": "ڈاؤن لوڈ شروع ہو گیا"
+    },
+    "open_error": {
+      "en": "Unable to open link",
+      "fa": "باز کردن لینک ممکن نیست",
+      "ru": "Не удалось открыть ссылку",
+      "ar": "تعذر فتح الرابط",
+      "hi": "लिंक नहीं खुल सका",
+      "ur": "لنک نہیں کھل سکا"
+    },
+    "buttons": [
+      {
+        "title": {
+          "en": "Download from GitHub",
+          "fa": "دریافت از گیت‌هاب",
+          "ru": "Скачать с GitHub",
+          "ar": "التنزيل من GitHub",
+          "hi": "GitHub से डाउनलोड करें",
+          "ur": "GitHub سے ڈاؤن لوڈ کریں"
+        },
+        "url": "https://github.com/DoCTuR-Dev/dlshost/releases",
+        "icon": "https://cdn.jsdelivr.net/npm/@tabler/icons@3.34.0/icons/brand-github.svg",
+        "type": "browser",
+        "enabled": true
+      },
+      {
+        "title": {
+          "en": "Telegram channel",
+          "fa": "کانال تلگرام",
+          "ru": "Канал Telegram",
+          "ar": "قناة Telegram",
+          "hi": "Telegram चैनल",
+          "ur": "ٹیلیگرام چینل"
+        },
+        "url": "https://t.me/dlshost",
+        "icon": "https://cdn.jsdelivr.net/npm/@tabler/icons@3.34.0/icons/brand-telegram.svg",
+        "type": "browser",
+        "enabled": true
+      }
+    ]
+  }
+}
+
