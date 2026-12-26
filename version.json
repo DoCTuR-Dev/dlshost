@@ -1,9 +1,9 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "update": {
     "enabled": true,
     "required": false,
-    "skip_enabled": true,
+    "skip_enabled": false,
     "title": {
       "en": "Update available",
       "fa": "به‌روزرسانی آماده است",
@@ -79,7 +79,7 @@
         "url": "https://t.me/dlshost",
         "icon": "https://cdn.jsdelivr.net/npm/@tabler/icons@3.34.0/icons/brand-telegram.svg",
         "type": "browser",
-        "enabled": true
+        "enabled": false
       }
     ]
   }
